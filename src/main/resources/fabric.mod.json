@@ -1,0 +1,20 @@
+﻿{
+  "schemaVersion": 1,
+  "id": "rexermod",
+  "version": "${version}",
+  "name": "Rexer Music Mod",
+  "description": "Музыкальное меню по правому Shift",
+  "authors": ["Rexer"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.rexer.mod.RexerMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.2",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
